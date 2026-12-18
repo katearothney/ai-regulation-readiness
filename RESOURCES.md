@@ -43,6 +43,7 @@ Status as of 2026-08-04. Verify a project is still maintained before you rely on
 
 - **[Croissant](https://github.com/mlcommons/croissant)** — MLCommons · Apache-2.0. Machine-readable dataset metadata (structure, provenance, licensing). *Helps with: dataset documentation, training-data provenance.*
 - **[Hugging Face model & dataset cards](https://github.com/huggingface/huggingface_hub)** — Hugging Face · Apache-2.0. Programmatically create standardized model/dataset cards. *Helps with: model documentation (the maintained successor to the archived Model Card Toolkit).*
+- **[NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)** — NeoMundi · Apache-2.0. Checks the integrity and supported signatures of exported AI measurement evidence, with a public reference package. *Helps with: verifying technical evidence referenced in documentation.*
 
 ## Explainability
 - **[SHAP](https://github.com/shap/shap)** — community · MIT. Feature-level explanations for any model. *Helps with: interpretability for high-risk decisions.*
